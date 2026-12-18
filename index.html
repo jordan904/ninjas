@@ -330,9 +330,6 @@
   .mobile-toggle span { display: block; width: 24px; height: 2px; background: var(--white); margin: 3px 0; transition: all 0.3s; }
   .mobile-toggle:focus-visible, .nav-links a:focus-visible { outline: 2px solid var(--red-light); outline-offset: 4px; }
 
-  /* Honeypot: bots fill it, people never see it */
-  .hp { position: absolute; left: -9999px; }
-
   /* The full menu needs about 1100px next to the logo and phone button, so
      narrower screens get the hamburger */
   @media (max-width: 1100px) {
@@ -641,7 +638,6 @@
         </select>
         <textarea name="message" placeholder="Tell us about your project..."></textarea>
         <input type="hidden" name="_subject" value="New Quote Request - Roof Ninjas Website">
-        <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
         <button type="submit" class="btn-primary" style="width:100%; text-align:center;">Send Request</button>
       </form>
     </div>
